@@ -25,12 +25,13 @@ SOURCES = [
             "_XUMINI_": "MagicX XU Mini M",
             "_RG353M_": "Anbernic RG353M",
             "_E5PLUS_": "GameMT E5 Plus",
+            "_RG351P_": "Anbernic RG351P",
         },
         "aliases": {"_RGB30_": {"_RGB20SX_": "Powkiddy RGB20SX"}},
         "note": "Debian base for TF1; spruceOS goes on TF2",
         # One card slot: the installer adds SPRUCEOS behind a rootfs of this
         # many GiB (dArkMoss firstboot's size) and puts spruceOS on it.
-        "single_card": {"_V10_": 11},
+        "single_card": {"_V10_": 11, "_RG351P_": 11},
         "single_card_note": "installer 2.0.1 or newer adds spruceOS to this card. Older installers: do a first boot, then install spruceOS on the spruce partition",
         "notes": {
             "_V10_": "flash to TF1, do a first boot, then install spruceOS on the spruce partition",
